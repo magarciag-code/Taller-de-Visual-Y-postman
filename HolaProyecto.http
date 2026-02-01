@@ -1,0 +1,6 @@
+@HolaProyecto_HostAddress = http://localhost:5147
+
+GET {{HolaProyecto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
